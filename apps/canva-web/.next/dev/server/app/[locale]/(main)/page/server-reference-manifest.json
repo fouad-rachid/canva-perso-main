@@ -1,0 +1,125 @@
+{
+  "node": {
+    "7f0e6530587c75d99be46b812eaa2763d2ec45ff60": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSessionData",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "action-browser"
+      },
+      "exportedName": "getSessionData",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    },
+    "7f6816a44ed9c2dd9cc55984bd7f96ec74ef345552": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCookie",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "action-browser"
+      },
+      "exportedName": "getCookie",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    },
+    "7f89098b8e99f86923cad23ff2052073772a2ee4a9": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "saveSessionTempSecureData",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "rsc"
+      },
+      "exportedName": "saveSessionTempSecureData",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    },
+    "7fa8b0d507b64353b0f2f16f579a1862eba1e859ed": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSession",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "rsc"
+      },
+      "exportedName": "getSession",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    },
+    "7fb0511a6c6f1b1902b584f1dae5cdfff9be370223": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "signOut",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "action-browser"
+      },
+      "exportedName": "signOut",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    },
+    "7fe1cb47f153b3e59f0d3c51437b38fcceedace7ac": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getSessionUser",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "rsc"
+      },
+      "exportedName": "getSessionUser",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    },
+    "7ff62addc80c5374c7e1ba5c668f963f0f3ba22af5": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "updateSession",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "action-browser"
+      },
+      "exportedName": "updateSession",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    },
+    "7ffa690f57721973faa88780168779265dcfdfceb3": {
+      "workers": {
+        "app/[locale]/(main)/page": {
+          "moduleId": "[project]/apps/canva-web/.next-internal/server/app/[locale]/(main)/page/actions.js { ACTIONS_MODULE0 => \"[project]/apps/canva-web/src/core/actions/session.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "removeSessionTempSecureData",
+          "filename": "apps/canva-web/src/core/actions/session.ts"
+        }
+      },
+      "layer": {
+        "app/[locale]/(main)/page": "rsc"
+      },
+      "exportedName": "removeSessionTempSecureData",
+      "filename": "apps/canva-web/src/core/actions/session.ts"
+    }
+  },
+  "edge": {}
+}

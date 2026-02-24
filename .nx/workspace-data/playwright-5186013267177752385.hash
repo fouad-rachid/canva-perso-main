@@ -1,0 +1,263 @@
+{
+  "3984489838359943236": {
+    "targets": {
+      "e2e": {
+        "command": "playwright test",
+        "options": {
+          "cwd": "{projectRoot}"
+        },
+        "parallelism": false,
+        "metadata": {
+          "technologies": [
+            "playwright"
+          ],
+          "description": "Runs Playwright Tests",
+          "help": {
+            "command": "pnpm exec playwright test --help",
+            "example": {
+              "options": {
+                "workers": 1
+              }
+            }
+          }
+        },
+        "cache": true,
+        "inputs": [
+          "default",
+          "^production",
+          {
+            "externalDependencies": [
+              "@playwright/test"
+            ]
+          }
+        ],
+        "outputs": [
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/test-output",
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/playwright-report"
+        ]
+      },
+      "e2e-ci--src/auth-flow.spec.ts": {
+        "command": "playwright test src/auth-flow.spec.ts --output=..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\test-output\\src-auth-flow-spec-ts",
+        "options": {
+          "cwd": "{projectRoot}",
+          "env": {
+            "PLAYWRIGHT_HTML_OUTPUT_DIR": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-auth-flow-spec-ts",
+            "PLAYWRIGHT_HTML_REPORT": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-auth-flow-spec-ts"
+          }
+        },
+        "parallelism": false,
+        "metadata": {
+          "technologies": [
+            "playwright"
+          ],
+          "description": "Runs Playwright Tests in src/auth-flow.spec.ts in CI",
+          "help": {
+            "command": "pnpm exec playwright test --help",
+            "example": {
+              "options": {
+                "workers": 1
+              }
+            }
+          }
+        },
+        "cache": true,
+        "inputs": [
+          "default",
+          "^production",
+          {
+            "externalDependencies": [
+              "@playwright/test"
+            ]
+          }
+        ],
+        "outputs": [
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/test-output/src-auth-flow-spec-ts",
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/playwright-report/src-auth-flow-spec-ts"
+        ]
+      },
+      "e2e-ci--src/create-project-flow.spec.ts": {
+        "command": "playwright test src/create-project-flow.spec.ts --output=..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\test-output\\src-create-project-flow-spec-ts",
+        "options": {
+          "cwd": "{projectRoot}",
+          "env": {
+            "PLAYWRIGHT_HTML_OUTPUT_DIR": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-create-project-flow-spec-ts",
+            "PLAYWRIGHT_HTML_REPORT": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-create-project-flow-spec-ts"
+          }
+        },
+        "parallelism": false,
+        "metadata": {
+          "technologies": [
+            "playwright"
+          ],
+          "description": "Runs Playwright Tests in src/create-project-flow.spec.ts in CI",
+          "help": {
+            "command": "pnpm exec playwright test --help",
+            "example": {
+              "options": {
+                "workers": 1
+              }
+            }
+          }
+        },
+        "cache": true,
+        "inputs": [
+          "default",
+          "^production",
+          {
+            "externalDependencies": [
+              "@playwright/test"
+            ]
+          }
+        ],
+        "outputs": [
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/test-output/src-create-project-flow-spec-ts",
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/playwright-report/src-create-project-flow-spec-ts"
+        ]
+      },
+      "e2e-ci--src/gumroad-webhook.spec.ts": {
+        "command": "playwright test src/gumroad-webhook.spec.ts --output=..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\test-output\\src-gumroad-webhook-spec-ts",
+        "options": {
+          "cwd": "{projectRoot}",
+          "env": {
+            "PLAYWRIGHT_HTML_OUTPUT_DIR": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-gumroad-webhook-spec-ts",
+            "PLAYWRIGHT_HTML_REPORT": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-gumroad-webhook-spec-ts"
+          }
+        },
+        "parallelism": false,
+        "metadata": {
+          "technologies": [
+            "playwright"
+          ],
+          "description": "Runs Playwright Tests in src/gumroad-webhook.spec.ts in CI",
+          "help": {
+            "command": "pnpm exec playwright test --help",
+            "example": {
+              "options": {
+                "workers": 1
+              }
+            }
+          }
+        },
+        "cache": true,
+        "inputs": [
+          "default",
+          "^production",
+          {
+            "externalDependencies": [
+              "@playwright/test"
+            ]
+          }
+        ],
+        "outputs": [
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/test-output/src-gumroad-webhook-spec-ts",
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/playwright-report/src-gumroad-webhook-spec-ts"
+        ]
+      },
+      "e2e-ci--src/webhook-log-trigger.spec.ts": {
+        "command": "playwright test src/webhook-log-trigger.spec.ts --output=..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\test-output\\src-webhook-log-trigger-spec-ts",
+        "options": {
+          "cwd": "{projectRoot}",
+          "env": {
+            "PLAYWRIGHT_HTML_OUTPUT_DIR": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-webhook-log-trigger-spec-ts",
+            "PLAYWRIGHT_HTML_REPORT": "..\\..\\dist\\.playwright\\apps\\canva-web-e2e\\playwright-report\\src-webhook-log-trigger-spec-ts"
+          }
+        },
+        "parallelism": false,
+        "metadata": {
+          "technologies": [
+            "playwright"
+          ],
+          "description": "Runs Playwright Tests in src/webhook-log-trigger.spec.ts in CI",
+          "help": {
+            "command": "pnpm exec playwright test --help",
+            "example": {
+              "options": {
+                "workers": 1
+              }
+            }
+          }
+        },
+        "cache": true,
+        "inputs": [
+          "default",
+          "^production",
+          {
+            "externalDependencies": [
+              "@playwright/test"
+            ]
+          }
+        ],
+        "outputs": [
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/test-output/src-webhook-log-trigger-spec-ts",
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/playwright-report/src-webhook-log-trigger-spec-ts"
+        ]
+      },
+      "e2e-ci": {
+        "executor": "nx:noop",
+        "cache": true,
+        "inputs": [
+          "default",
+          "^production",
+          {
+            "externalDependencies": [
+              "@playwright/test"
+            ]
+          }
+        ],
+        "outputs": [
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/test-output",
+          "{workspaceRoot}/dist/.playwright/apps/canva-web-e2e/playwright-report"
+        ],
+        "dependsOn": [
+          {
+            "target": "e2e-ci--src/auth-flow.spec.ts",
+            "projects": "self",
+            "params": "forward"
+          },
+          {
+            "target": "e2e-ci--src/create-project-flow.spec.ts",
+            "projects": "self",
+            "params": "forward"
+          },
+          {
+            "target": "e2e-ci--src/gumroad-webhook.spec.ts",
+            "projects": "self",
+            "params": "forward"
+          },
+          {
+            "target": "e2e-ci--src/webhook-log-trigger.spec.ts",
+            "projects": "self",
+            "params": "forward"
+          }
+        ],
+        "parallelism": false,
+        "metadata": {
+          "technologies": [
+            "playwright"
+          ],
+          "description": "Runs Playwright Tests in CI",
+          "nonAtomizedTarget": "e2e",
+          "help": {
+            "command": "pnpm exec playwright test --help",
+            "example": {
+              "options": {
+                "workers": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "metadata": {
+      "targetGroups": {
+        "E2E (CI)": [
+          "e2e-ci--src/auth-flow.spec.ts",
+          "e2e-ci--src/create-project-flow.spec.ts",
+          "e2e-ci--src/gumroad-webhook.spec.ts",
+          "e2e-ci--src/webhook-log-trigger.spec.ts",
+          "e2e-ci"
+        ]
+      }
+    }
+  }
+}

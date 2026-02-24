@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@canva-web/*": [
+        "./apps/canva-web/*"
+      ]
+    }
+  },
+  "extends": "..\\..\\..\\..\\apps\\mock-api\\tsconfig.app.json"
+}

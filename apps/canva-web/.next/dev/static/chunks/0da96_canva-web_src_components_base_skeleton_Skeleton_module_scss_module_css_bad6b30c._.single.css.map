@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///D:/code-project/canva_perso_template/canva-perso-main/apps/canva-web/src/components/base/skeleton/Skeleton.module.scss"],"sourcesContent":[".base-skeleton {\n    background-color: rgba(122, 122, 122, 0.11);\n    height: 1em;\n    width: 30px;\n    display: block;\n    animation: mag-ske-animation 2s ease-in-out 0.5s infinite;\n    border-radius: 6px;\n    margin-bottom: 5px;\n}\n\n@keyframes mag-ske-animation {\n    0% {\n        opacity: 1;\n    }\n\n    50% {\n        opacity: 0.4;\n    }\n\n    100% {\n        opacity: 1;\n    }\n}"],"names":[],"mappings":"AAAA;;;;;;;;;;AAUA"}}]
+}

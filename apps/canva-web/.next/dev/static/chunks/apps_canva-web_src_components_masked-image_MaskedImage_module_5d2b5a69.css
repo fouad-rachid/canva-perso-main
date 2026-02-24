@@ -1,0 +1,23 @@
+/* [project]/apps/canva-web/src/components/masked-image/MaskedImage.module.css [app-client] (css) */
+.MaskedImage-module__Ugzd-a__container {
+  aspect-ratio: 500 / 549.53;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.MaskedImage-module__Ugzd-a__imageWrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.MaskedImage-module__Ugzd-a__maskedImage {
+  object-fit: cover;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/*# sourceMappingURL=apps_canva-web_src_components_masked-image_MaskedImage_module_5d2b5a69.css.map*/

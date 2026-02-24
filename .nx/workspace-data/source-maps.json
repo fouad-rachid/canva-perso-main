@@ -1,0 +1,1986 @@
+{
+  "apps/canva-web": {
+    "root": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.dev": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.options": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.executor": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.options.cwd": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.options.command": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.options": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.dependsOn": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.executor": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.options.cwd": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.options.command": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "apps/canva-web/next.config.ts",
+      "@nx/next/plugin"
+    ],
+    "targets.lint": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "apps/canva-web/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "name": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.executor": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.options.script": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.scriptContent": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.start.metadata.runCommand": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "apps/canva-web/package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "// targets": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.dependsOn": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.debugPrerender": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.buildTarget": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.dev": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.port": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.turbo": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.dev": [
+      "apps/canva-web/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "apps/canva-web-e2e": {
+    "root": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "metadata.targetGroups": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "metadata.targetGroups.E2E (CI)": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "metadata.targetGroups.E2E (CI).0": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "metadata.targetGroups.E2E (CI).1": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "metadata.targetGroups.E2E (CI).2": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "metadata.targetGroups.E2E (CI).3": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "metadata.targetGroups.E2E (CI).4": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.options": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.parallelism": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.metadata": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.cache": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.inputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.outputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.executor": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.options.cwd": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.options.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.metadata.technologies": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.metadata.technologies.0": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.metadata.description": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.metadata.help": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.metadata.help.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e.metadata.help.example": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.options": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.metadata": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.cache": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.inputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.outputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.executor": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.options.cwd": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.options.env": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.options.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.metadata.technologies": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.metadata.technologies.0": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.metadata.description": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.metadata.help": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.metadata.help.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.metadata.help.example": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.options": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.metadata": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.cache": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.inputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.outputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.executor": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.options.cwd": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.options.env": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.options.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.metadata.technologies": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.metadata.technologies.0": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.metadata.description": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.metadata.help": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.metadata.help.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.metadata.help.example": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.options": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.metadata": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.cache": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.inputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.outputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.executor": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.options.cwd": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.options.env": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.options.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.metadata.technologies": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.metadata.technologies.0": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.metadata.description": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.metadata.help": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.metadata.help.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.metadata.help.example": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.options": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.metadata": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.cache": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.inputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.outputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.executor": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.options.cwd": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.options.env": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.options.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.metadata.technologies": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.metadata.technologies.0": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.metadata.description": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.metadata.help": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.metadata.help.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.metadata.help.example": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.executor": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.cache": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.inputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.outputs": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.dependsOn": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.parallelism": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata.technologies": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata.technologies.0": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata.description": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata.nonAtomizedTarget": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata.help": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata.help.command": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.e2e-ci.metadata.help.example": [
+      "apps/canva-web-e2e/playwright.config.ts",
+      "@nx/playwright/plugin"
+    ],
+    "targets.lint": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "apps/canva-web-e2e/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "name": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "// targets": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "implicitDependencies.canva-web": [
+      "apps/canva-web-e2e/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.e2e-ci--src/auth-flow.spec.ts.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e-ci--src/create-project-flow.spec.ts.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e-ci--src/gumroad-webhook.spec.ts.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ],
+    "targets.e2e-ci--src/webhook-log-trigger.spec.ts.dependsOn": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  },
+  "apps/i18n": {
+    "root": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "apps/i18n/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "name": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.defaultConfiguration": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.platform": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.format": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.bundle": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.main": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.generatePackageJson": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.esbuildOptions": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.esbuildOptions": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.buildTarget": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.runBuildTargetDependencies": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.all": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.all.executor": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.all.options": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.all.dependsOn": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.all.options.commands": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.all.options.parallel": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.en": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.en.executor": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.en.options": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.en.dependsOn": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.en.options.command": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.he": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.he.executor": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.he.options": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.he.dependsOn": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.he.options.command": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.es": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.es.executor": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.es.options": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.es.dependsOn": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.gen.es.options.command": [
+      "apps/i18n/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "libs/canva-editor": {
+    "root": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "libs/canva-editor/eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "projectType": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.options": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.executor": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.options.cwd": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.options.command": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata.technologies": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata.technologies.0": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata.description": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata.help": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata.help.command": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata.help.example": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve.metadata.deprecated": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve-static": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve-static.executor": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve-static.options": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve-static.options.buildTarget": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.serve-static.options.spa": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.cache": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.inputs": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.executor": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.cwd": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.options.command": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.description": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.technologies.0": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help.command": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.typecheck.metadata.help.example": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "libs/canva-editor/vite.config.ts",
+      "@nx/vite/plugin"
+    ],
+    "name": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva clone": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva editor": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canvajs": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva.js": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:react canvajs": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:graphic design tool": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:online design software": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:react design app": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva alternative": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:responsive design": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:drag-and-drop design": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:collaboration in design": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:user-friendly design tool": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:seo-friendly design": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:social media graphics tool": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:javascript design tool": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva-like editor": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva-inspired design": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva-style graphics": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:canva alternative for react": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageExports": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.executor": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.options.script": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.scriptContent": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.dev.metadata.runCommand": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint.executor": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint.options": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint.metadata": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint.options.script": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint.metadata.scriptContent": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.lint.metadata.runCommand": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.executor": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.options": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.metadata": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.options.script": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.metadata.scriptContent": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.preview.metadata.runCommand": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "libs/canva-editor/package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "release": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.cwd": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.nx-release-publish.options.packageRoot": [
+      "libs/canva-editor/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "apps/canva-admin": {
+    "root": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ]
+  },
+  "apps/canva-admin/providers/strapi-provider-email-mailer-api": {
+    "root": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ]
+  },
+  "apps/mock-api": {
+    "root": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.cache": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.inputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.outputs": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.executor": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.cwd": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.options.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.technologies.0": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.description": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.command": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "targets.lint.metadata.help.example": [
+      "eslint.config.mjs",
+      "@nx/eslint/plugin"
+    ],
+    "name": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.outputs": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.defaultConfiguration": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.platform": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.outputPath": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.format": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.bundle": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.main": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.tsConfig": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.assets": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.generatePackageJson": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.esbuildOptions": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.development": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.configurations.production.esbuildOptions": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.defaultConfiguration": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.buildTarget": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.runBuildTargetDependencies": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.development.buildTarget": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.configurations.production.buildTarget": [
+      "apps/mock-api/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  ".": {
+    "root": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "includedScripts": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.local-registry": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.local-registry.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.local-registry.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.local-registry.options.port": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.local-registry.options.config": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.local-registry.options.storage": [
+      "project.json",
+      "nx/core/project-json"
+    ]
+  }
+}

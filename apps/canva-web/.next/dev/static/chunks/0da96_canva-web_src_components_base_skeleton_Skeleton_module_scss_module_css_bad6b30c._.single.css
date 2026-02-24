@@ -1,0 +1,26 @@
+/* [project]/apps/canva-web/src/components/base/skeleton/Skeleton.module.scss.module.css [app-client] (css) */
+.Skeleton-module-scss-module__ZFNt5q__base-skeleton {
+  background-color: #7a7a7a1c;
+  border-radius: 6px;
+  width: 30px;
+  height: 1em;
+  margin-bottom: 5px;
+  animation: 2s ease-in-out .5s infinite Skeleton-module-scss-module__ZFNt5q__mag-ske-animation;
+  display: block;
+}
+
+@keyframes Skeleton-module-scss-module__ZFNt5q__mag-ske-animation {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: .4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/*# sourceMappingURL=0da96_canva-web_src_components_base_skeleton_Skeleton_module_scss_module_css_bad6b30c._.single.css.map*/

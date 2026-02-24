@@ -1,0 +1,43 @@
+/* [project]/apps/canva-web/src/components/card/top-card/TopPageCard.module.css [app-client] (css) */
+.TopPageCard-module__IltVCG__card {
+  position: relative;
+  overflow: hidden;
+}
+
+.TopPageCard-module__IltVCG__cardBackground {
+  --tw-gradient-from: #0f172a;
+  --tw-gradient-to: #0f172a00;
+  --tw-gradient-stops: var(--tw-gradient-from), #3d4450;
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+  z-index: -10;
+  contain: layout;
+  border-radius: .75rem;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.TopPageCard-module__IltVCG__cardBackgroundImage {
+  filter: blur(40px);
+  will-change: transform, filter;
+  pointer-events: none;
+  position: absolute;
+  top: -4rem;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.TopPageCard-module__IltVCG__heading {
+  color: #fff;
+  font-size: 3rem;
+}
+
+.TopPageCard-module__IltVCG__subHeading {
+  color: #94a3b8;
+}
+
+.TopPageCard-module__IltVCG__underline {
+  color: var(--primary-color);
+}
+
+/*# sourceMappingURL=apps_canva-web_src_components_card_top-card_TopPageCard_module_f11a09ad.css.map*/

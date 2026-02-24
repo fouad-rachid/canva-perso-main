@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///D:/code-project/canva_perso_template/canva-perso-main/apps/canva-web/src/components/masked-image/MaskedImage.module.css"],"sourcesContent":[".container {\n  position: relative;\n  width: 100%;\n  max-width: 500px; /* Adjust to desired max size */\n  aspect-ratio: 500 / 549.53; /* Match SVG viewBox */\n  margin: 0 auto;\n}\n\n.imageWrapper {\n  position: relative;\n  width: 100%;\n  height: 100%;\n}\n\n.maskedImage {\n  object-fit: cover;\n  display: block;\n  width: 100% !important;\n  height: 100% !important;\n}"],"names":[],"mappings":"AAAA;;;;;;;;AAQA;;;;;;AAMA"}}]
+}

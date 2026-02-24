@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/code-project/canva_perso_template/canva-perso-main/apps/canva-web/src/app/global-error.tsx"],"sourcesContent":["'use client'; // Error boundaries must be Client Components\nexport const dynamic = 'force-dynamic';\nimport Error from 'next/error';\nimport { useEffect } from 'react';\n\nconst GlobalError = ({ error, reset }: {\n  error: Error & { digest?: string }\n  reset: () => void\n}) => {\n  useEffect(() => {\n    // Sentry.captureException(error);\n  }, [error]);\n\n  return (\n    // global-error must include html and body tags\n    <html>\n        <head><title>Global Error</title></head>\n    <body>\n    <h2>Something went wrong!</h2>\n    <button onClick={() => reset()}>Try again</button>\n    </body>\n    </html>\n  );\n}\n\nexport default GlobalError;"],"names":[],"mappings":";;;;;;;AAGA;;;AAHA,cAAc,6CAA6C;AACpD,MAAM,UAAU;;AAIvB,MAAM,cAAc,CAAC,EAAE,KAAK,EAAE,KAAK,EAGlC;;IACC,IAAA,yRAAS;iCAAC;QACR,kCAAkC;QACpC;gCAAG;QAAC;KAAM;IAEV,OACE,+CAA+C;kBAC/C,4SAAC;;0BACG,4SAAC;0BAAK,cAAA,4SAAC;8BAAM;;;;;;;;;;;0BACjB,4SAAC;;kCACD,4SAAC;kCAAG;;;;;;kCACJ,4SAAC;wBAAO,SAAS,IAAM;kCAAS;;;;;;;;;;;;;;;;;;AAIpC;GAlBM;KAAA;uCAoBS"}}]
+}

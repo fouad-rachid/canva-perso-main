@@ -1,0 +1,9 @@
+{
+  "/[locale]/(blog)/blog/page": "app/[locale]/(blog)/blog/page.js",
+  "/[locale]/(main)/(auth)/demo/page": "app/[locale]/(main)/(auth)/demo/page.js",
+  "/[locale]/(main)/docs/page": "app/[locale]/(main)/docs/page.js",
+  "/[locale]/(main)/page": "app/[locale]/(main)/page.js",
+  "/[locale]/(main)/templates/page": "app/[locale]/(main)/templates/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/configuration/route": "app/api/configuration/route.js"
+}

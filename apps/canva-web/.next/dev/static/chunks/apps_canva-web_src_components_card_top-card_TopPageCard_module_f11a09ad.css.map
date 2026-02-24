@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///D:/code-project/canva_perso_template/canva-perso-main/apps/canva-web/src/components/card/top-card/TopPageCard.module.css"],"sourcesContent":[".card {\n    position: relative;\n    overflow: hidden;\n  }\n  \n  .cardBackground {\n    --tw-gradient-from: #0f172a;\n    --tw-gradient-to: rgba(15, 23, 42, 0);\n    --tw-gradient-stops: var(--tw-gradient-from), #3d4450;\n    background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));\n    position: absolute;\n    top: 0;\n    left: 0;\n    bottom: 0;\n    right: 0;\n    z-index: -10;\n    contain: layout;\n    overflow: hidden;\n    border-radius: 0.75rem; /* Matches className=\"rounded-xl\" */\n  }\n  \n  .cardBackgroundImage {\n    position: absolute;\n    top: -4rem;\n    left: 50%;\n    transform: translateX(-50%);\n    filter: blur(40px);\n    will-change: transform, filter;\n    pointer-events: none;\n  }\n  \n  .heading {\n    color: #fff;\n    font-size: 3rem;\n  }\n  \n  .subHeading {\n    color: rgb(148, 163, 184);\n  }\n  \n  .underline {\n    color: var(--primary-color);\n  }"],"names":[],"mappings":"AAAA;;;;;AAKE;;;;;;;;;;;;;AAgBA;;;;;;;;;;AAUA;;;;;AAKA;;;;AAIA"}}]
+}
